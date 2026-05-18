@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Denniuss/VideosShop.git/static/css/main.2f6ac7a5.css",
+    "main.js": "/Denniuss/VideosShop.git/static/js/main.7216569f.js",
+    "index.html": "/Denniuss/VideosShop.git/index.html",
+    "main.2f6ac7a5.css.map": "/Denniuss/VideosShop.git/static/css/main.2f6ac7a5.css.map",
+    "main.7216569f.js.map": "/Denniuss/VideosShop.git/static/js/main.7216569f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2f6ac7a5.css",
+    "static/js/main.7216569f.js"
+  ]
+}
